@@ -98,10 +98,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn about contributing to th
 
 ## Fork 日志
 
-- **上游仓库**：[remotion-dev/remotion](https://github.com/remotion-dev/remotion)（`main`）
-- **最近同步**：2026-12-09（同步至上游 `main` @ `14f58bb`）
+基于 [remotion-dev/remotion](https://github.com/remotion-dev/remotion)，相比上游新增内容：
 
-### 变更记录
-
-- `main`：与上游保持同步，无额外改动。
-- `studio-panels`（2026-10-17，`9acba67`）：在 `@remotion/studio` 新增 `<StudioPanel id title>` 组件，可将 composition UI 通过 portal 渲染到右侧边栏独立标签页中，并为 options sidebar 拆分独立的 `localStorage` key。
+- `main` 分支：与上游保持一致，无额外改动。
+- `studio-panels` 分支：在 `@remotion/studio` 新增 `<StudioPanel id title>` 组件，可将 composition UI 通过 portal 渲染到右侧边栏独立标签页中，并为左右边栏拆分独立的 `localStorage` key。
